@@ -4,7 +4,7 @@ Most of us find out what our rights are only when we suddenly need them. Civil S
 
 You pick a topic, answer five questions, and get a plain explanation after each one. There's also a quick card game where you sort rights from duties before the clock runs out.
 
-It started as my Smart India Hackathon 2024 idea. I found the old flowcharts and turned them into a working demo, so this is a fresh rebuild and not the hackathon code.
+It started as my Smart India Hackathon 2024 idea. I found my old flowcharts and turned them into a working demo, so this is a fresh rebuild and not the hackathon code.
 
 ## What's in it
 
@@ -18,7 +18,7 @@ It started as my Smart India Hackathon 2024 idea. I found the old flowcharts and
 
 Download the repo and open `index.html`. That's it, there's nothing to install.
 
-It's plain HTML, CSS and JavaScript, and your progress is saved in the browser. The questions are all in `data.js`, so that's the file to edit if you want to add more. Everything else happens in `app.js`.
+It's plain HTML, CSS and JavaScript, and your progress is saved in the browser. All the questions are in `data.js`, so thats the file to edit if you want to add more. Everything else happens in `app.js`.
 
 ## How it fits together
 
